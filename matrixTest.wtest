@@ -1,9 +1,19 @@
+import pasajeros.*
+import nave.*
 
 
-describe "group of tests " {
 
-  test "test 01" {
-    assert.equals(100, 50+50)
+describe "test nave" {
+
+  test "esta el elegido neo en la nave" {
+    nave.agregarPasajero(neo)
+    nave.agregarPasajero(morfeo)
+    nave.agregarPasajero(trinity)
+    nave.naveChoca()
+    assert.equals(5, neo.vitalidad())
+    assert.equals(7, morfeo.vitalidad())
+    assert.equals(0, trinity.vitalidad())
   }
 
 }
+
